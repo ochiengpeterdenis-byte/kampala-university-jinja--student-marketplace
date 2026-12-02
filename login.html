@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login | KUJ Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Kampala University Jinja Student Marketplace</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<main class="form-container">
+    <h2>Student Login</h2>
+    <p>Welcome back! Log in to your marketplace account.</p>
+
+    <form id="loginForm">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+
+        <button type="submit" class="btn">Login</button>
+
+        <p id="loginMessage" role="status"></p>
+    </form>
+
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+</main>
+
+<footer>
+    <p>&copy; 2026 Kampala University Jinja Student Marketplace</p>
+</footer>
+
+<script type="module" src="auth.js"></script>
+</body>
+</html>

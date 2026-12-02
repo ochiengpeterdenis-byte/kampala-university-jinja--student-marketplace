@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Products - KUJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            KAMPALA UNIVERSITY
+            <span> JINJA MARKETPLACE</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Marketplace</a>
+            <a href="sell-product.html">Sell Product</a>
+            <a href="cart.html">Cart</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container section">
+
+    <div class="section-title">
+        <h2>Student Marketplace</h2>
+        <p>Explore products offered by fellow students.</p>
+    </div>
+
+    <div class="search-box" style="border:1px solid #ddd">
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search for products..."
+        >
+
+        <button class="btn btn-primary" onclick="filterProducts()">
+            Search
+        </button>
+    </div>
+
+    <br>
+
+    <div class="form-group">
+        <label for="categoryFilter">Filter by category</label>
+
+        <select id="categoryFilter" onchange="filterProducts()">
+            <option value="">All Categories</option>
+            <option value="Books">Books</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Hostel">Hostel Items</option>
+            <option value="Food">Food</option>
+            <option value="Others">Others</option>
+        </select>
+    </div>
+
+    <div id="productGrid" class="product-grid">
+
+        <div class="product-card" data-category="Books">
+            <div class="product-image">📚</div>
+            <div class="product-info">
+                <h3>Programming Textbook</h3>
+                <p>Category: Books</p>
+                <p class="price">UGX 25,000</p>
+                <a href="product-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="Electronics">
+            <div class="product-image">🎧</div>
+            <div class="product-info">
+                <h3>Headphones</h3>
+                <p>Category: Electronics</p>
+                <p class="price">UGX 35,000</p>
+                <a href="product-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="Fashion">
+            <div class="product-image">👕</div>
+            <div class="product-info">
+                <h3>Casual T-Shirt</h3>
+                <p>Category: Fashion</p>
+                <p class="price">UGX 20,000</p>
+                <a href="product-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="Hostel">
+            <div class="product-image">🛏️</div>
+            <div class="product-info">
+                <h3>Hostel Bedding</h3>
+                <p>Category: Hostel</p>
+                <p class="price">UGX 45,000</p>
+                <a href="product-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="Others">
+            <div class="product-image">🎒</div>
+            <div class="product-info">
+                <h3>Student Backpack</h3>
+                <p>Category: Others</p>
+                <p class="price">UGX 30,000</p>
+                <a href="product-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noProducts" style="display:none; text-align:center; margin:30px">
+        No matching products found.
+    </p>
+
+</main>
+
+<footer>
+    <p>© 2026 Kampala University Student Marketplace @DENIS</p>
+</footer>
+
+<script src="search.js"></script>
+
+</body>
+</html>

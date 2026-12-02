@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell a Product | KUJ Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Kampala University Jinja Student Marketplace</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="form-container">
+    <h2>Post a Product for Sale</h2>
+    <p>Enter your product details below.</p>
+
+    <form id="sellProductForm">
+        <label for="productName">Product Name</label>
+        <input type="text" id="productName" placeholder="e.g. Laptop" required>
+
+        <label for="category">Product Category</label>
+        <select id="category" required>
+            <option value="">Select category</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Books">Books</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Hostel">Hostel Items</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="price">Price (UGX)</label>
+        <input type="number" id="price" min="1" placeholder="Enter price" required>
+
+        <label for="description">Product Description</label>
+        <textarea id="description" rows="5" placeholder="Describe your product" required></textarea>
+
+        <label for="productImage">Product Photograph</label>
+        <input type="file" id="productImage" accept="image/*" required>
+
+        <button type="submit" class="btn">Post Product</button>
+
+        <p id="productMessage" role="status"></p>
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2026 Kampala University Jinja Student Marketplace</p>
+</footer>
+
+<script type="module" src="cloudinary.js"></script>
+<script type="module" src="products.js"></script>
+</body>
+</html>

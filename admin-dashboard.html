@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | KUJ Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Kampala University Jinja Student Marketplace</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="dashboard">
+    <h2>Administrator Dashboard</h2>
+    <p>Manage marketplace activities and monitor platform operations.</p>
+
+    <section class="dashboard-card">
+        <h3>Marketplace Statistics</h3>
+        <p>Total Students: <span id="totalStudents">Loading...</span></p>
+        <p>Total Products: <span id="totalProducts">Loading...</span></p>
+        <p>Total Orders: <span id="totalOrders">Loading...</span></p>
+    </section>
+
+    <section class="dashboard-card">
+        <h3>Manage Products</h3>
+        <div id="adminProducts">
+            <p>Marketplace products will appear here.</p>
+        </div>
+    </section>
+
+    <section class="dashboard-card">
+        <h3>Manage Orders</h3>
+        <div id="adminOrders">
+            <p>Marketplace orders will appear here.</p>
+        </div>
+    </section>
+
+    <section class="dashboard-card">
+        <h3>Student Management</h3>
+        <div id="adminStudents">
+            <p>Registered students will appear here.</p>
+        </div>
+    </section>
+
+    <button type="button" id="adminLogoutButton" class="btn">
+        Logout
+    </button>
+</main>
+
+<footer>
+    <p>&copy; 2026 Kampala University Jinja Student Marketplace</p>
+</footer>
+
+<script type="module" src="auth.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
